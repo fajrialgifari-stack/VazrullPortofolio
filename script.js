@@ -204,34 +204,6 @@
   // =========================================================================
   const PROJECTS = [
     {
-      id: "siakad-mini",
-      category: "fullstack",
-      theme: "preview-theme-cyan",
-      label: "SIAKAD Mini",
-      metric: "PHP + MySQL",
-      tech: ["HTML5", "Bootstrap 5", "PHP", "MySQL", "JavaScript"],
-      liveUrl: "https://github.com/fajrialgifari-stack",
-      repoUrl: "https://github.com/fajrialgifari-stack",
-      idLang: {
-        categoryLabel: "Full-Stack · Tugas Sistem Informasi",
-        title: "SIAKAD Mini — Sistem Informasi Akademik",
-        desc: "Aplikasi web pengelolaan data mahasiswa, pengisian KRS, dan rekap nilai semester berbasis Bootstrap 5 dan MySQL.",
-        challenge:
-          "Pengelolaan data mahasiswa dan nilai mata kuliah secara manual sering menimbulkan duplikasi data serta keterlambatan rekap.",
-        solution:
-          "Merancang database relasional (ERD) untuk mahasiswa, dosen, dan mata kuliah beserta fitur login multi-role dan cetak KHS otomatis."
-      },
-      en: {
-        categoryLabel: "Full-Stack · Information System",
-        title: "SIAKAD Mini — Academic Information System",
-        desc: "Web application for student records, course registration (KRS), and semester grade reporting built with Bootstrap 5 and MySQL.",
-        challenge:
-          "Manual tracking of student enrollments and course grades often caused duplicate records and slow reporting.",
-        solution:
-          "Designed a normalized relational schema (ERD) with multi-role authentication and automated grade transcript views."
-      }
-    },
-    {
       id: "e-kantin-unpam",
       category: "fullstack",
       theme: "preview-theme-emerald",
@@ -315,62 +287,35 @@
           "Implemented the MVC pattern using Java Servlets as Controllers, JSP & JSTL as Views, and the DAO pattern for MySQL database access. Features include a flash sale countdown timer, sidebar category filter, wishlist, and a star-rating review system."
       }
     },
-    {
-      id: "web-pendaftaran",
-      category: "frontend",
-      theme: "preview-theme-amber",
-      label: "Web Pendaftaran",
-      metric: "HTML + CSS + Form",
-      tech: ["HTML5", "CSS3", "JavaScript"],
-      liveUrl: "https://github.com/fajrialgifari-stack",
-      repoUrl: "https://github.com/fajrialgifari-stack",
-      idLang: {
-        categoryLabel: "Frontend · Tugas Pemrograman Web 1",
-        title: "Website Pendaftaran Mahasiswa",
-        desc: "Website multi-halaman (Beranda, Profil, Pendaftaran) dengan form registrasi lengkap mencakup input teks, email, password, tanggal lahir, radio button gender, dropdown program studi, checkbox minat, textarea, dan upload foto.",
-        challenge:
-          "Membangun website statis multi-halaman yang rapi dan terstruktur menggunakan HTML murni dan CSS kustom tanpa framework, dengan form yang mencakup berbagai jenis input.",
-        solution:
-          "Menerapkan semantic HTML5 (header, nav, main, section, footer) dan CSS eksternal untuk layout konsisten antar halaman, dilengkapi berbagai tipe input HTML5 untuk form pendaftaran yang lengkap."
-      },
-      en: {
-        categoryLabel: "Frontend · Web Programming 1 Assignment",
-        title: "Student Registration Website",
-        desc: "Multi-page website (Home, Profile, Registration) with a complete registration form covering text, email, password, date, gender radio buttons, program study dropdown, interest checkboxes, textarea, and photo upload.",
-        challenge:
-          "Building a clean and structured multi-page static website using pure HTML and custom CSS without any framework, with a form covering various input types.",
-        solution:
-          "Applied semantic HTML5 (header, nav, main, section, footer) and external CSS for consistent layout across pages, combined with diverse HTML5 input types for a thorough registration form."
-      }
-    },
-    {
-      id: "js-dom-learning",
-      category: "frontend",
-      theme: "preview-theme-rose",
-      label: "JS & DOM Lab",
-      metric: "Vanilla JS",
-      tech: ["HTML5", "CSS3", "JavaScript ES6", "DOM API"],
-      liveUrl: "https://github.com/fajrialgifari-stack",
-      repoUrl: "https://github.com/fajrialgifari-stack",
-      idLang: {
-        categoryLabel: "Frontend · Tugas Pemrograman Web 1",
-        title: "JavaScript & DOM Manipulation Lab",
-        desc: "Kumpulan latihan JavaScript mencakup function, object, method, array, dan manipulasi DOM — termasuk studi kasus kalkulator nilai akhir mahasiswa dengan bobot absensi, tugas, UTS, dan UAS.",
-        challenge:
-          "Memahami konsep dasar pemrograman JavaScript seperti function expression, object dengan method, dan cara memanipulasi elemen HTML secara dinamis menggunakan DOM API.",
-        solution:
-          "Mempraktikkan berbagai paradigma JS: function biasa, function expression, object literal dengan method hitungnilaiakhir(), manipulasi style & innerHTML via getElementById, getElementsByTagName, querySelector, dan loop pada NodeList."
-      },
-      en: {
-        categoryLabel: "Frontend · Web Programming 1 Assignment",
-        title: "JavaScript & DOM Manipulation Lab",
-        desc: "JavaScript exercise collection covering functions, objects, methods, arrays, and DOM manipulation — including a student final grade calculator with weighted attendance, assignment, midterm, and final exam scores.",
-        challenge:
-          "Understanding core JavaScript concepts such as function expressions, objects with methods, and dynamically manipulating HTML elements using the DOM API.",
-        solution:
-          "Practiced multiple JS paradigms: regular functions, function expressions, object literals with methods (e.g. hitungnilaiakhir()), and DOM manipulation via getElementById, getElementsByTagName, querySelector, and NodeList iteration."
-      }
-    }
+    
+    // {
+    //   id: "js-dom-learning",
+    //   category: "frontend",
+    //   theme: "preview-theme-rose",
+    //   label: "JS & DOM Lab",
+    //   metric: "Vanilla JS",
+    //   tech: ["HTML5", "CSS3", "JavaScript ES6", "DOM API"],
+    //   liveUrl: "https://github.com/fajrialgifari-stack",
+    //   repoUrl: "https://github.com/fajrialgifari-stack",
+    //   idLang: {
+    //     categoryLabel: "Frontend · Tugas Pemrograman Web 1",
+    //     title: "JavaScript & DOM Manipulation Lab",
+    //     desc: "Kumpulan latihan JavaScript mencakup function, object, method, array, dan manipulasi DOM — termasuk studi kasus kalkulator nilai akhir mahasiswa dengan bobot absensi, tugas, UTS, dan UAS.",
+    //     challenge:
+    //       "Memahami konsep dasar pemrograman JavaScript seperti function expression, object dengan method, dan cara memanipulasi elemen HTML secara dinamis menggunakan DOM API.",
+    //     solution:
+    //       "Mempraktikkan berbagai paradigma JS: function biasa, function expression, object literal dengan method hitungnilaiakhir(), manipulasi style & innerHTML via getElementById, getElementsByTagName, querySelector, dan loop pada NodeList."
+    //   },
+    //   en: {
+    //     categoryLabel: "Frontend · Web Programming 1 Assignment",
+    //     title: "JavaScript & DOM Manipulation Lab",
+    //     desc: "JavaScript exercise collection covering functions, objects, methods, arrays, and DOM manipulation — including a student final grade calculator with weighted attendance, assignment, midterm, and final exam scores.",
+    //     challenge:
+    //       "Understanding core JavaScript concepts such as function expressions, objects with methods, and dynamically manipulating HTML elements using the DOM API.",
+    //     solution:
+    //       "Practiced multiple JS paradigms: regular functions, function expressions, object literals with methods (e.g. hitungnilaiakhir()), and DOM manipulation via getElementById, getElementsByTagName, querySelector, and NodeList iteration."
+    //   }
+    // }
   ];
 
   // =========================================================================
