@@ -1,0 +1,831 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="dark" data-vibe="aurora">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portofolio Pribadi M. Fajri Algifari (Vazrull) — Mahasiswa Sistem Informasi UNPAM Serang, Web Developer yang mencintai alam, seni, sesama, dan kemajuan modern." />
+  <meta name="theme-color" content="#05100d" />
+  <title>M. Fajri Algifari (Vazrull) — Eco-Artistic Web Developer</title>
+
+  <!-- Google Fonts (Modern Tech + Editorial Art Serif) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,600;1,700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Bootstrap 5.3.3 CSS & Bootstrap Icons (Framework) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+
+  <!-- Custom Immersive Eco-Artistic Styles -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Scroll Progress Vine -->
+  <div class="scroll-progress" aria-hidden="true">
+    <div class="scroll-progress-bar" id="scrollProgressBar"></div>
+  </div>
+
+  <!-- Interactive Ambient Cursor Aura -->
+  <div class="cursor-aura" id="cursorAura" aria-hidden="true"></div>
+
+  <!-- Living Bioluminescent Ecosystem & Parallax Nature Layers -->
+  <div class="bg-canvas" aria-hidden="true">
+    <div class="bg-orb bg-orb-1"></div>
+    <div class="bg-orb bg-orb-2"></div>
+    <div class="bg-orb bg-orb-3"></div>
+    <div class="bg-noise"></div>
+    <div class="bg-grid"></div>
+
+    <!-- Interactive Particle Canvas -->
+    <canvas id="livingCanvas" class="living-canvas"></canvas>
+
+    <!-- Layered Forest Horizon, Mountains, Foliage & Wildlife Mural (with Parallax) -->
+    <svg class="bg-nature-scene" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
+      <g class="parallax-layer" data-depth="0.12">
+        <!-- Radiant Sun / Moon Halo -->
+        <circle class="nature-sun" cx="1140" cy="210" r="145" />
+        <circle class="nature-sun-ring" cx="1140" cy="210" r="195" fill="none" stroke-dasharray="6 8" />
+      </g>
+
+      <g class="parallax-layer" data-depth="0.22">
+        <!-- Distant Mountain Ridges -->
+        <path class="nature-ridge-far" d="M0 640 L180 515 L360 595 L590 465 L820 585 L1060 445 L1280 560 L1440 495 L1440 900 L0 900 Z" />
+      </g>
+
+      <g class="parallax-layer" data-depth="0.34">
+        <path class="nature-ridge-mid" d="M0 715 C220 615, 420 735, 670 645 C920 555, 1180 680, 1440 605 L1440 900 L0 900 Z" />
+      </g>
+
+      <g class="parallax-layer" data-depth="0.45">
+        <!-- Foreground Rolling Forest Canopy -->
+        <path class="nature-canopy" d="M0 805 Q90 735 190 795 T390 775 T610 805 T850 765 T1090 795 T1310 755 L1440 785 L1440 900 L0 900 Z" />
+      </g>
+
+      <!-- Botanical Leaves Framing Top-Left & Bottom-Right -->
+      <g class="nature-foliage parallax-layer" data-depth="0.18">
+        <path d="M-20 40 C45 65, 110 120, 175 185" fill="none" stroke="currentColor" stroke-width="2.5" />
+        <path d="M25 62 C70 20, 130 22, 142 66 C105 88, 55 86, 25 62 Z" />
+        <path d="M72 100 C128 65, 185 80, 188 126 C145 142, 95 130, 72 100 Z" />
+        <path d="M18 92 C-10 135, 10 190, 56 196 C78 158, 58 112, 18 92 Z" />
+
+        <path d="M1455 80 C1385 110, 1315 160, 1255 235" fill="none" stroke="currentColor" stroke-width="2.4" />
+        <path d="M1405 102 C1355 58, 1295 68, 1292 114 C1330 134, 1380 126, 1405 102 Z" />
+        <path d="M1350 148 C1292 118, 1242 138, 1246 184 C1290 194, 1334 176, 1350 148 Z" />
+
+        <path d="M-15 880 C55 780, 135 725, 225 690" fill="none" stroke="currentColor" stroke-width="2.5" />
+        <path d="M40 815 C20 755, 58 712, 96 732 C98 776, 72 806, 40 815 Z" />
+        <path d="M98 765 C86 708, 126 672, 162 695 C158 738, 132 762, 98 765 Z" />
+      </g>
+
+      <!-- Wildlife: Soaring Birds & Butterflies -->
+      <g class="nature-wildlife parallax-layer" data-depth="0.28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+        <path d="M275 185 Q292 168 308 185 Q324 168 340 185" />
+        <path d="M342 152 Q355 139 368 152 Q381 139 394 152" />
+        <path d="M312 222 Q322 212 332 222 Q342 212 352 222" />
+      </g>
+      <path class="nature-butterfly" d="M1230 345 C1214 322, 1188 330, 1202 352 C1188 366, 1208 380, 1228 362 C1248 380, 1268 366, 1254 352 C1268 330, 1242 322, 1230 345 Z" />
+
+      <!-- Flowing Organic Contour Lines -->
+      <g class="nature-contours" fill="none" stroke="currentColor" stroke-width="1">
+        <path d="M-80 390 C 240 310, 480 460, 780 365 C 1060 280, 1280 410, 1520 330" />
+        <path d="M-80 430 C 250 350, 490 500, 790 405 C 1070 320, 1290 450, 1520 370" />
+      </g>
+    </svg>
+
+    <!-- Drifting Golden Fireflies / Pollen Motes -->
+    <div class="firefly f1"></div>
+    <div class="firefly f2"></div>
+    <div class="firefly f3"></div>
+    <div class="firefly f4"></div>
+    <div class="firefly f5"></div>
+  </div>
+
+  <!-- Skip Link -->
+  <a class="skip-link" href="#main-content" data-i18n="a11y.skip">Lompat ke konten utama</a>
+
+  <!-- Navbar (Bootstrap 5 Responsive Navbar + Atmosphere Vibe + Light/Dark Toggle) -->
+  <header class="sticky-top glass-navbar">
+    <nav class="navbar navbar-expand-lg py-2" aria-label="Navigasi Utama">
+      <div class="container">
+        <a class="navbar-brand brand d-flex align-items-center gap-2" href="#home">
+          <span class="brand-mark"><i class="bi bi-flower2 me-1" aria-hidden="true"></i>&lt;/&gt;</span>
+          <span class="brand-text">Vazrull<span class="accent-dot">.</span>dev</span>
+        </a>
+
+        <div class="d-flex align-items-center gap-2 order-lg-3">
+          <!-- Refreshing Atmosphere / Vibe Switcher -->
+          <div class="vibe-switcher d-none d-sm-inline-flex" role="group" aria-label="Suasana warna">
+            <button type="button" class="vibe-dot active" data-vibe="aurora" title="Aurora Canopy (Awal)" aria-label="Suasana Aurora Canopy" aria-pressed="true"></button>
+            <button type="button" class="vibe-dot" data-vibe="breeze" title="Botanical Breeze (Segar)" aria-label="Suasana Botanical Breeze" aria-pressed="false"></button>
+            <button type="button" class="vibe-dot" data-vibe="blossom" title="Twilight Blossom (Ekspresif)" aria-label="Suasana Twilight Blossom" aria-pressed="false"></button>
+          </div>
+
+          <!-- Light / Dark Theme Toggle -->
+          <button
+            type="button"
+            class="theme-toggle-btn"
+            id="themeToggleBtn"
+            aria-label="Ubah tema Terang atau Gelap"
+            aria-pressed="false"
+            title="Mode Terang / Gelap"
+          >
+            <i class="bi bi-sun-fill" id="themeToggleIcon" aria-hidden="true"></i>
+          </button>
+
+          <!-- Bilingual Switcher -->
+          <div class="lang-toggle" role="group" aria-label="Language switcher">
+            <button type="button" class="lang-btn active" data-lang="id" aria-pressed="true">ID</button>
+            <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+          </div>
+
+          <a href="#contact" class="btn btn-gradient btn-sm d-none d-lg-inline-flex align-items-center gap-1" data-i18n="nav.hire">
+            Hubungi Saya
+          </a>
+
+          <button
+            class="navbar-toggler glass-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#mainNavbar"
+            aria-controls="mainNavbar"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+        </div>
+
+        <div class="collapse navbar-collapse order-lg-2" id="mainNavbar">
+          <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-lg-1">
+            <li class="nav-item">
+              <a class="nav-link active" href="#home" data-i18n="nav.home">Beranda</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#about" data-i18n="nav.about">Tentang Saya</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#skills" data-i18n="nav.skills">Kemampuan</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#projects" data-i18n="nav.projects">Proyek</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contact" data-i18n="nav.contact">Kontak</a>
+            </li>
+          </ul>
+
+          <!-- Mobile Vibe Switcher -->
+          <div class="d-flex d-sm-none align-items-center justify-content-between pt-2 pb-1 border-top border-subtle mt-2">
+            <span class="small text-muted-theme" data-i18n="nav.vibeLabel">Suasana Visual</span>
+            <div class="vibe-switcher" role="group" aria-label="Suasana warna mobile">
+              <button type="button" class="vibe-dot active" data-vibe="aurora" aria-label="Aurora Canopy" aria-pressed="true"></button>
+              <button type="button" class="vibe-dot" data-vibe="breeze" aria-label="Botanical Breeze" aria-pressed="false"></button>
+              <button type="button" class="vibe-dot" data-vibe="blossom" aria-label="Twilight Blossom" aria-pressed="false"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- ================================================================
+         1. HOME / BERANDA (IMMERSIVE & EXPRESSIVE HERO)
+         ================================================================ -->
+    <section class="section hero-section" id="home">
+      <div class="container">
+        <div class="row align-items-center g-4 g-lg-5">
+          <div class="col-lg-7 reveal">
+            <div class="d-flex flex-wrap align-items-center gap-2 mb-3">
+              <div class="glass-pill">
+                <span class="pulse-dot" aria-hidden="true"></span>
+                <span data-i18n="hero.badge">Informatics Student · Eco &amp; Art-Driven Web Developer</span>
+              </div>
+              <span class="expressive-role-pill" id="roleTicker" aria-live="polite">
+                <i class="bi bi-sparkles me-1" aria-hidden="true"></i>
+                <span id="roleTickerText">Nature-Inspired Builder</span>
+              </span>
+            </div>
+
+            <h1 class="hero-title mb-3">
+              <span class="hero-greeting-line" data-i18n="hero.greeting">Halo, saya</span>
+              <span class="gradient-text hero-name">M. Fajri Algifari</span>
+              <span class="nickname-badge">(Vazrull)</span>
+            </h1>
+
+            <blockquote class="hero-motto-card mb-3">
+              <i class="bi bi-quote text-accent" aria-hidden="true"></i>
+              <span class="hero-motto" data-i18n="hero.motto">“Selama ada kemauan pasti ada jalan.”</span>
+            </blockquote>
+
+            <p class="hero-subtitle mb-4" data-i18n="hero.subtitle">
+              Mahasiswa Sistem Informasi di Universitas Pamulang Kampus Serang yang memadukan kecintaan pada alam, ketelitian seni, dan kepedulian terhadap sesama dengan kemajuan teknologi web modern.
+            </p>
+
+            <!-- Value Pills Reflecting Personality -->
+            <div class="d-flex flex-wrap gap-2 mb-4">
+              <span class="value-badge"><i class="bi bi-tree-fill me-1"></i><span data-i18n="hero.valNature">Cinta Alam &amp; Makhluk Hidup</span></span>
+              <span class="value-badge"><i class="bi bi-palette-fill me-1"></i><span data-i18n="hero.valArt">Seni &amp; Presisi Detail</span></span>
+              <span class="value-badge"><i class="bi bi-heart-fill me-1"></i><span data-i18n="hero.valHuman">Peduli Sesama</span></span>
+              <span class="value-badge"><i class="bi bi-cpu-fill me-1"></i><span data-i18n="hero.valModern">Teknologi Modern</span></span>
+            </div>
+
+            <div class="d-flex flex-wrap gap-3 mb-4">
+              <a href="#projects" class="btn btn-gradient btn-magnetic d-inline-flex align-items-center gap-2">
+                <span data-i18n="hero.ctaProjects">Lihat Proyek Saya</span>
+                <i class="bi bi-arrow-right" aria-hidden="true"></i>
+              </a>
+              <a href="#about" class="btn btn-glass btn-magnetic d-inline-flex align-items-center gap-2" data-i18n="hero.ctaAbout">
+                Profil Lengkap
+              </a>
+            </div>
+
+            <!-- Social Links -->
+            <div class="d-flex flex-wrap align-items-center gap-2">
+              <a href="https://github.com/fajrialgifari-stack" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="GitHub" title="GitHub">
+                <i class="bi bi-github"></i>
+              </a>
+              <a href="https://www.linkedin.com/in/m-fajri-algifari-595401452?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="LinkedIn" title="LinkedIn">
+                <i class="bi bi-linkedin"></i>
+              </a>
+              <a href="https://www.instagram.com/fjrialgifari?bqrl=ZXBjaTJoMGxjazU1" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Instagram" title="Instagram">
+                <i class="bi bi-instagram"></i>
+              </a>
+              <a href="https://www.tiktok.com/@vzrll_" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="TikTok" title="TikTok">
+                <i class="bi bi-tiktok"></i>
+              </a>
+              <a href="mailto:fajrialgifaribackup@gmail.com" class="social-icon" aria-label="Email" title="Email">
+                <i class="bi bi-envelope-fill"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Interactive 3D Tilt Profile Card -->
+          <div class="col-lg-5 reveal" style="--delay: 120ms">
+            <div class="glass-card glow-card profile-hero-card tilt-card p-4 text-center" data-tilt>
+              <div class="profile-status-bar d-flex align-items-center justify-content-between mb-3">
+                <span class="status-chip">
+                  <span class="pulse-dot sm" aria-hidden="true"></span>
+                  <span data-i18n="hero.liveStatus">Terbuka Kolaborasi</span>
+                </span>
+                <span class="font-mono small text-muted-theme" id="localClock">--:-- WIB</span>
+              </div>
+
+              <div class="profile-orbital-stage mx-auto mb-3">
+                <div class="orbital-ring orbital-ring-outer" aria-hidden="true"></div>
+                <div class="orbital-ring orbital-ring-inner" aria-hidden="true"></div>
+                <span class="orbital-badge badge-top-right" aria-hidden="true"><i class="bi bi-leaf-fill"></i></span>
+                <span class="orbital-badge badge-bottom-left" aria-hidden="true"><i class="bi bi-braces"></i></span>
+
+                <div class="profile-avatar-wrap">
+                  <img
+                    src="assets/profile.svg"
+                    alt="Foto Profil M. Fajri Algifari (Vazrull)"
+                    class="profile-avatar-img"
+                    width="220"
+                    height="220"
+                  />
+                </div>
+              </div>
+
+              <h2 class="h4 fw-bold mb-1">M. Fajri Algifari</h2>
+              <p class="text-accent font-mono small mb-3">@Vazrull · NIM 241091700348</p>
+
+              <div class="profile-meta-pills d-flex flex-wrap justify-content-center gap-2 mb-4">
+                <span class="meta-chip"><i class="bi bi-mortarboard me-1"></i>UNPAM Serang</span>
+                <span class="meta-chip"><i class="bi bi-diagram-3 me-1"></i>Sistem Informasi</span>
+              </div>
+
+              <div class="row g-2 window-metrics-bs">
+                <div class="col-4">
+                  <div class="metric-chip">
+                    <span class="metric-value" data-count-target="6" data-count-suffix="+">6+</span>
+                    <span class="metric-label" data-i18n="hero.statProjects">Proyek</span>
+                  </div>
+                </div>
+                <div class="col-4">
+                  <div class="metric-chip">
+                    <span class="metric-value">BS 5</span>
+                    <span class="metric-label" data-i18n="hero.statFramework">Framework</span>
+                  </div>
+                </div>
+                <div class="col-4">
+                  <div class="metric-chip">
+                    <span class="metric-value" data-count-target="100" data-count-suffix="%">100%</span>
+                    <span class="metric-label" data-i18n="hero.statPassion">Dedikasi</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Gentle Scroll Cue -->
+        <div class="hero-scroll-cue text-center mt-4 mt-lg-5 reveal" style="--delay: 220ms">
+          <a href="#about" class="scroll-cue-link" aria-label="Gulir ke bagian Tentang Saya">
+            <span class="scroll-cue-label" data-i18n="hero.scrollCue">Jelajahi Karya &amp; Cerita</span>
+            <span class="scroll-cue-mouse" aria-hidden="true">
+              <span class="scroll-cue-wheel"></span>
+            </span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         KINETIC MARQUEE RIBBON (EXPRESSIVE ETHOS & STACK)
+         ================================================================ -->
+    <div class="ethos-ribbon" aria-hidden="true">
+      <div class="ethos-track" id="ethosTrack">
+        <div class="ethos-group">
+          <span class="ethos-item"><i class="bi bi-flower2"></i> <span data-i18n="ribbon.nature">Cinta Alam &amp; Makhluk Hidup</span></span>
+          <span class="ethos-sep">✦</span>
+          <span class="ethos-item"><i class="bi bi-brush"></i> <span data-i18n="ribbon.art">Seni &amp; Presisi Detail</span></span>
+          <span class="ethos-sep">✦</span>
+          <span class="ethos-item"><i class="bi bi-people-fill"></i> <span data-i18n="ribbon.human">Humanis &amp; Peduli Sesama</span></span>
+          <span class="ethos-sep">✦</span>
+          <span class="ethos-item"><i class="bi bi-code-square"></i> <span data-i18n="ribbon.tech">Teknologi Web Modern</span></span>
+          <span class="ethos-sep">✦</span>
+          <span class="ethos-item font-serif-italic" data-i18n="ribbon.motto">Selama ada kemauan pasti ada jalan</span>
+          <span class="ethos-sep">✦</span>
+        </div>
+        <div class="ethos-group" aria-hidden="true">
+          <span class="ethos-item"><i class="bi bi-flower2"></i> <span data-i18n="ribbon.nature">Cinta Alam &amp; Makhluk Hidup</span></span>
+          <span class="ethos-sep">✦</span>
+          <span class="ethos-item"><i class="bi bi-brush"></i> <span data-i18n="ribbon.art">Seni &amp; Presisi Detail</span></span>
+          <span class="ethos-sep">✦</span>
+          <span class="ethos-item"><i class="bi bi-people-fill"></i> <span data-i18n="ribbon.human">Humanis &amp; Peduli Sesama</span></span>
+          <span class="ethos-sep">✦</span>
+          <span class="ethos-item"><i class="bi bi-code-square"></i> <span data-i18n="ribbon.tech">Teknologi Web Modern</span></span>
+          <span class="ethos-sep">✦</span>
+          <span class="ethos-item font-serif-italic" data-i18n="ribbon.motto">Selama ada kemauan pasti ada jalan</span>
+          <span class="ethos-sep">✦</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ================================================================
+         2. ABOUT ME / TENTANG SAYA (EXPRESSIVE BENTO & 4 PILLARS)
+         ================================================================ -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag" data-i18n="about.tag">01 / Tentang Saya</span>
+          <h2 class="section-title" data-i18n="about.title">Harmoni Alam, Seni &amp; Teknologi Modern</h2>
+          <p class="section-subtitle" data-i18n="about.subtitle">
+            Mengenal nilai hidup, kecintaan terhadap makhluk hidup dan estetika, serta dedikasi saya dalam bidang Sistem Informasi.
+          </p>
+        </div>
+
+        <div class="row g-4 align-items-stretch">
+          <div class="col-lg-7 reveal">
+            <div class="glass-card glow-card p-4 p-md-5 h-100 d-flex flex-column justify-content-between">
+              <div>
+                <p class="about-lead mb-3" data-i18n="about.lead">
+                  Saya M. Fajri Algifari (Vazrull) — mahasiswa Sistem Informasi yang percaya bahwa kemajuan teknologi modern harus berjalan selaras dengan kelestarian alam, kehangatan sesama manusia, dan keindahan seni.
+                </p>
+                <p class="about-body mb-4" data-i18n="about.body">
+                  Menempuh studi di Universitas Pamulang Kampus Serang, saya dikenal teliti dan perfeksionis dalam merancang antarmuka maupun struktur kode. Kecintaan saya pada lingkungan, hewan, tumbuhan, serta karya seni menginspirasi gaya desain yang bersih, berani, namun tetap humanis. Dengan tekad “Selama ada kemauan pasti ada jalan”, saya terus berkembang menciptakan solusi web yang bermanfaat.
+                </p>
+              </div>
+
+              <!-- Interactive 4 Pillars Explorer -->
+              <div class="pillars-explorer mb-3">
+                <div class="d-flex flex-wrap gap-2 mb-3" role="tablist" aria-label="Pilar Nilai">
+                  <button type="button" class="pillar-tab active" data-pillar="nature" role="tab" aria-selected="true">
+                    <i class="bi bi-tree-fill me-1"></i><span data-i18n="about.p1Label">Alam</span>
+                  </button>
+                  <button type="button" class="pillar-tab" data-pillar="art" role="tab" aria-selected="false">
+                    <i class="bi bi-palette-fill me-1"></i><span data-i18n="about.p2Label">Seni</span>
+                  </button>
+                  <button type="button" class="pillar-tab" data-pillar="human" role="tab" aria-selected="false">
+                    <i class="bi bi-heart-fill me-1"></i><span data-i18n="about.p3Label">Sesama</span>
+                  </button>
+                  <button type="button" class="pillar-tab" data-pillar="tech" role="tab" aria-selected="false">
+                    <i class="bi bi-cpu-fill me-1"></i><span data-i18n="about.p4Label">Teknologi</span>
+                  </button>
+                </div>
+                <div class="pillar-panel" id="pillarPanel" role="tabpanel">
+                  <div class="d-flex align-items-start gap-3">
+                    <span class="pillar-panel-icon" id="pillarIcon"><i class="bi bi-tree-fill"></i></span>
+                    <div>
+                      <h3 class="h6 fw-bold mb-1" id="pillarTitle">Selaras dengan Alam &amp; Makhluk Hidup</h3>
+                      <p class="small text-muted-theme mb-0" id="pillarDesc">Terinspirasi dari ketenangan hutan, tumbuhan, dan satwa—menghadirkan desain digital yang terasa organik, segar, dan tidak melelahkan mata.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="row g-3">
+                <div class="col-sm-6">
+                  <div class="highlight-item h-100">
+                    <span class="highlight-icon"><i class="bi bi-stars text-accent"></i></span>
+                    <div>
+                      <h3 data-i18n="about.h1Title">Presisi &amp; Estetika Seni</h3>
+                      <p data-i18n="about.h1Desc">Detail UI yang rapi, simetris, nyaman dipandang, dan responsif di setiap ukuran layar.</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-sm-6">
+                  <div class="highlight-item h-100">
+                    <span class="highlight-icon"><i class="bi bi-globe-asia-australia text-accent"></i></span>
+                    <div>
+                      <h3 data-i18n="about.h2Title">Humanis &amp; Progresif</h3>
+                      <p data-i18n="about.h2Desc">Mendukung inovasi teknologi modern yang ramah lingkungan dan memberi dampak positif bagi sesama.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Personal Data Card -->
+          <div class="col-lg-5 reveal" style="--delay: 100ms">
+            <div class="glass-card glow-card p-4 p-md-5 h-100 d-flex flex-column justify-content-between">
+              <div>
+                <h3 class="h5 fw-bold mb-4 d-flex align-items-center gap-2">
+                  <i class="bi bi-person-vcard text-accent"></i>
+                  <span data-i18n="about.infoTitle">Informasi Diri</span>
+                </h3>
+
+                <ul class="identity-list">
+                  <li>
+                    <span class="id-label" data-i18n="about.lblName">Nama Lengkap</span>
+                    <span class="id-value">M. Fajri Algifari</span>
+                  </li>
+                  <li>
+                    <span class="id-label" data-i18n="about.lblNick">Nama Panggilan</span>
+                    <span class="id-value">Vazrull</span>
+                  </li>
+                  <li>
+                    <span class="id-label" data-i18n="about.lblNim">NIM</span>
+                    <div class="d-flex align-items-center justify-content-between gap-2">
+                      <span class="id-value font-mono">241091700348</span>
+                      <button type="button" class="btn-copy btn-copy-sm" id="copyNimBtn" data-i18n="contact.copyBtn">Salin</button>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="id-label" data-i18n="about.lblCampus">Kampus</span>
+                    <span class="id-value">Universitas Pamulang Kampus Serang</span>
+                  </li>
+                  <li>
+                    <span class="id-label" data-i18n="about.lblMajor">Program Studi</span>
+                    <span class="id-value">Sistem Informasi</span>
+                  </li>
+                  <li>
+                    <span class="id-label" data-i18n="about.lblEmail">Email</span>
+                    <span class="id-value">fajrialgifaribackup@gmail.com</span>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="now-exploring-box mt-4">
+                <span class="now-label">
+                  <span class="pulse-dot sm" aria-hidden="true"></span>
+                  <span data-i18n="about.nowLabel">Fokus Saat Ini</span>
+                </span>
+                <p class="small mb-0 mt-1" data-i18n="about.nowDesc">
+                  UI/UX Ekspresif · Sistem Informasi Web · Java &amp; Full-Stack Craftsmanship
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         3. SKILLS / KEMAMPUAN
+         ================================================================ -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag" data-i18n="skills.tag">02 / Kemampuan</span>
+          <h2 class="section-title" data-i18n="skills.title">Keahlian Teknis &amp; Framework</h2>
+          <p class="section-subtitle" data-i18n="skills.subtitle">
+            Perpaduan keterampilan teknis yang terstruktur, ketelitian visual, dan perangkat pengembangan web modern.
+          </p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-4 reveal">
+            <article class="glass-card glow-card skill-card h-100">
+              <div class="skill-icon-box">
+                <i class="bi bi-code-slash fs-4"></i>
+              </div>
+              <h3 data-i18n="skills.cat1">Frontend &amp; UI Web</h3>
+              <p data-i18n="skills.cat1Desc">Membangun antarmuka website modern yang responsif di perangkat desktop maupun mobile.</p>
+
+              <div class="skill-bars mb-3">
+                <div class="skill-bar-item">
+                  <div class="d-flex justify-content-between small mb-1">
+                    <span>HTML5 &amp; CSS3</span><span class="text-accent font-mono">90%</span>
+                  </div>
+                  <div class="progress glass-progress" role="progressbar" aria-label="HTML5 and CSS3" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100">
+                    <div class="progress-bar" data-width="90%" style="width: 0%"></div>
+                  </div>
+                </div>
+                <div class="skill-bar-item">
+                  <div class="d-flex justify-content-between small mb-1">
+                    <span>Bootstrap 5</span><span class="text-accent font-mono">85%</span>
+                  </div>
+                  <div class="progress glass-progress" role="progressbar" aria-label="Bootstrap 5" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100">
+                    <div class="progress-bar" data-width="85%" style="width: 0%"></div>
+                  </div>
+                </div>
+                <div class="skill-bar-item">
+                  <div class="d-flex justify-content-between small mb-1">
+                    <span>JavaScript (ES6+)</span><span class="text-accent font-mono">80%</span>
+                  </div>
+                  <div class="progress glass-progress" role="progressbar" aria-label="JavaScript" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100">
+                    <div class="progress-bar" data-width="80%" style="width: 0%"></div>
+                  </div>
+                </div>
+              </div>
+
+              <ul class="tag-list">
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>Bootstrap 5</li>
+                <li>JavaScript</li>
+              </ul>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-4 reveal" style="--delay: 80ms">
+            <article class="glass-card glow-card skill-card h-100">
+              <div class="skill-icon-box">
+                <i class="bi bi-hdd-network fs-4"></i>
+              </div>
+              <h3 data-i18n="skills.cat2">Backend &amp; Basis Data</h3>
+              <p data-i18n="skills.cat2Desc">Pengelolaan data, pembuatan API sederhana, serta perancangan database relasional.</p>
+
+              <div class="skill-bars mb-3">
+                <div class="skill-bar-item">
+                  <div class="d-flex justify-content-between small mb-1">
+                    <span>MySQL / SQL</span><span class="text-accent font-mono">82%</span>
+                  </div>
+                  <div class="progress glass-progress" role="progressbar" aria-label="MySQL" aria-valuenow="82" aria-valuemin="0" aria-valuemax="100">
+                    <div class="progress-bar" data-width="82%" style="width: 0%"></div>
+                  </div>
+                </div>
+                <div class="skill-bar-item">
+                  <div class="d-flex justify-content-between small mb-1">
+                    <span>PHP / Node.js</span><span class="text-accent font-mono">75%</span>
+                  </div>
+                  <div class="progress glass-progress" role="progressbar" aria-label="PHP and Node.js" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100">
+                    <div class="progress-bar" data-width="75%" style="width: 0%"></div>
+                  </div>
+                </div>
+                <div class="skill-bar-item">
+                  <div class="d-flex justify-content-between small mb-1">
+                    <span>REST API &amp; JSON</span><span class="text-accent font-mono">78%</span>
+                  </div>
+                  <div class="progress glass-progress" role="progressbar" aria-label="REST API" aria-valuenow="78" aria-valuemin="0" aria-valuemax="100">
+                    <div class="progress-bar" data-width="78%" style="width: 0%"></div>
+                  </div>
+                </div>
+              </div>
+
+              <ul class="tag-list">
+                <li>MySQL</li>
+                <li>PHP</li>
+                <li>Node.js</li>
+                <li>REST API</li>
+              </ul>
+            </article>
+          </div>
+
+          <div class="col-md-12 col-lg-4 reveal" style="--delay: 160ms">
+            <article class="glass-card glow-card skill-card h-100">
+              <div class="skill-icon-box">
+                <i class="bi bi-diagram-3 fs-4"></i>
+              </div>
+              <h3 data-i18n="skills.cat3">Sistem Informasi &amp; Seni UI</h3>
+              <p data-i18n="skills.cat3Desc">Alur kerja kolaboratif, perancangan sistem terstruktur, dan estetika antarmuka.</p>
+
+              <div class="skill-bars mb-3">
+                <div class="skill-bar-item">
+                  <div class="d-flex justify-content-between small mb-1">
+                    <span>Git &amp; GitHub</span><span class="text-accent font-mono">84%</span>
+                  </div>
+                  <div class="progress glass-progress" role="progressbar" aria-label="Git and GitHub" aria-valuenow="84" aria-valuemin="0" aria-valuemax="100">
+                    <div class="progress-bar" data-width="84%" style="width: 0%"></div>
+                  </div>
+                </div>
+                <div class="skill-bar-item">
+                  <div class="d-flex justify-content-between small mb-1">
+                    <span>UML &amp; ERD Design</span><span class="text-accent font-mono">85%</span>
+                  </div>
+                  <div class="progress glass-progress" role="progressbar" aria-label="UML and ERD" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100">
+                    <div class="progress-bar" data-width="85%" style="width: 0%"></div>
+                  </div>
+                </div>
+                <div class="skill-bar-item">
+                  <div class="d-flex justify-content-between small mb-1">
+                    <span>Figma &amp; Visual Design</span><span class="text-accent font-mono">82%</span>
+                  </div>
+                  <div class="progress glass-progress" role="progressbar" aria-label="Figma" aria-valuenow="82" aria-valuemin="0" aria-valuemax="100">
+                    <div class="progress-bar" data-width="82%" style="width: 0%"></div>
+                  </div>
+                </div>
+              </div>
+
+              <ul class="tag-list">
+                <li>Git &amp; GitHub</li>
+                <li>VS Code</li>
+                <li>Figma</li>
+                <li>UML / ERD</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         4. PORTFOLIO / PROJECTS (6 PROYEK DENGAN BESPOKE MINI PREVIEW)
+         ================================================================ -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header d-flex flex-wrap align-items-end justify-content-between gap-3 reveal">
+          <div>
+            <span class="section-tag" data-i18n="projects.tag">03 / Daftar Proyek</span>
+            <h2 class="section-title mb-0" data-i18n="projects.title">Proyek &amp; Karya Pilihan</h2>
+          </div>
+
+          <div class="filter-tabs" role="tablist" aria-label="Filter proyek">
+            <button type="button" class="filter-btn active" data-filter="all" data-i18n="projects.filterAll">Semua (6)</button>
+            <button type="button" class="filter-btn" data-filter="fullstack" data-i18n="projects.filterFullstack">Full-Stack</button>
+            <button type="button" class="filter-btn" data-filter="frontend" data-i18n="projects.filterFrontend">Frontend</button>
+          </div>
+        </div>
+
+        <div class="row g-4" id="projectsGrid">
+          <!-- Rendered dynamically via script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         5. CONTACT / KONTAK
+         ================================================================ -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag" data-i18n="contact.tag">04 / Kontak</span>
+          <h2 class="section-title" data-i18n="contact.title">Mari Terhubung &amp; Berkolaborasi</h2>
+          <p class="section-subtitle" data-i18n="contact.subtitle">
+            Terbuka untuk diskusi proyek web, kolaborasi komunitas peduli lingkungan &amp; teknologi, atau peluang magang.
+          </p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-lg-5 reveal">
+            <div class="glass-card glow-card p-4 h-100">
+              <h3 class="h4 fw-bold mb-2" data-i18n="contact.directTitle">Kanal Langsung</h3>
+              <p class="text-muted-theme small mb-4" data-i18n="contact.directDesc">
+                Hubungi saya melalui email atau ikuti aktivitas karya saya di media sosial berikut.
+              </p>
+
+              <div class="d-grid gap-3">
+                <div class="contact-method-item">
+                  <span class="method-label" data-i18n="contact.emailLabel">Email</span>
+                  <div class="d-flex align-items-center justify-content-between flex-wrap gap-2">
+                    <a href="mailto:fajrialgifaribackup@gmail.com" class="method-value">fajrialgifaribackup@gmail.com</a>
+                    <button type="button" class="btn-copy" id="copyEmailBtn" data-i18n="contact.copyBtn">Salin</button>
+                  </div>
+                </div>
+
+                <div class="contact-method-item">
+                  <span class="method-label" data-i18n="contact.locationLabel">Domisili &amp; Kampus</span>
+                  <span class="method-value">Serang, Banten · UNPAM Kampus Serang</span>
+                </div>
+
+                <div class="contact-method-item">
+                  <span class="method-label" data-i18n="contact.socialLabel">Media Sosial</span>
+                  <div class="d-flex flex-wrap gap-2 mt-2">
+                    <a href="https://github.com/fajrialgifari-stack" target="_blank" rel="noopener noreferrer" class="btn btn-glass btn-sm">
+                      <i class="bi bi-github me-1"></i>GitHub
+                    </a>
+                    <a href="https://www.linkedin.com/in/m-fajri-algifari-595401452?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer" class="btn btn-glass btn-sm">
+                      <i class="bi bi-linkedin me-1"></i>LinkedIn
+                    </a>
+                    <a href="https://www.instagram.com/fjrialgifari?bqrl=ZXBjaTJoMGxjazU1" target="_blank" rel="noopener noreferrer" class="btn btn-glass btn-sm">
+                      <i class="bi bi-instagram me-1"></i>Instagram
+                    </a>
+                    <a href="https://www.tiktok.com/@vzrll_" target="_blank" rel="noopener noreferrer" class="btn btn-glass btn-sm">
+                      <i class="bi bi-tiktok me-1"></i>TikTok
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-7 reveal" style="--delay: 100ms">
+            <form class="glass-card glow-card p-4 h-100" id="contactForm" novalidate>
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label for="nameInput" class="form-label small fw-semibold" data-i18n="contact.formName">Nama Lengkap</label>
+                  <input type="text" class="form-control glass-input" id="nameInput" name="name" required autocomplete="name" placeholder="Nama Anda" data-i18n-placeholder="contact.formNamePh" />
+                </div>
+                <div class="col-md-6">
+                  <label for="emailInput" class="form-label small fw-semibold" data-i18n="contact.formEmail">Alamat Email</label>
+                  <input type="email" class="form-control glass-input" id="emailInput" name="email" required autocomplete="email" placeholder="nama@email.com" data-i18n-placeholder="contact.formEmailPh" />
+                </div>
+                <div class="col-12">
+                  <label for="subjectInput" class="form-label small fw-semibold" data-i18n="contact.formSubject">Subjek</label>
+                  <input type="text" class="form-control glass-input" id="subjectInput" name="subject" required placeholder="Diskusi proyek atau kolaborasi" data-i18n-placeholder="contact.formSubjectPh" />
+                </div>
+                <div class="col-12">
+                  <label for="messageInput" class="form-label small fw-semibold" data-i18n="contact.formMessage">Pesan</label>
+                  <textarea class="form-control glass-input" id="messageInput" name="message" rows="4" required placeholder="Tulis pesan Anda di sini..." data-i18n-placeholder="contact.formMessagePh"></textarea>
+                </div>
+                <div class="col-12 mt-3">
+                  <button type="submit" class="btn btn-gradient btn-magnetic w-100 py-2 d-inline-flex align-items-center justify-content-center gap-2" id="submitContactBtn">
+                    <span data-i18n="contact.formSubmit">Kirim Pesan</span>
+                    <i class="bi bi-send-fill" aria-hidden="true"></i>
+                  </button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================================================================
+       6. FOOTER
+       ================================================================ -->
+  <footer class="footer py-4">
+    <div class="container">
+      <div class="row align-items-center gy-3">
+        <div class="col-md-6 text-center text-md-start">
+          <div class="fw-bold mb-1">
+            M. Fajri Algifari <span class="text-accent">(Vazrull)</span>
+          </div>
+          <p class="small text-muted-theme mb-0">
+            &copy; <span id="currentYear">2026</span> · <span data-i18n="footer.rights">NIM 241091700348 · Sistem Informasi UNPAM Serang.</span>
+          </p>
+        </div>
+
+        <div class="col-md-6 d-flex flex-wrap justify-content-center justify-content-md-end align-items-center gap-3">
+          <a href="#home" class="footer-link" data-i18n="nav.home">Beranda</a>
+          <a href="#about" class="footer-link" data-i18n="nav.about">Tentang Saya</a>
+          <a href="#skills" class="footer-link" data-i18n="nav.skills">Kemampuan</a>
+          <a href="#projects" class="footer-link" data-i18n="nav.projects">Proyek</a>
+          <a href="#home" class="back-to-top" data-i18n="footer.top">Ke Atas ↑</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5 Modal for Project Details -->
+  <div class="modal fade" id="projectModal" tabindex="-1" aria-labelledby="modalTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content glass-modal">
+        <div class="modal-header border-0 pb-1">
+          <div>
+            <div class="modal-badge" id="modalCategory"></div>
+            <h3 class="modal-title fs-4 fw-bold" id="modalTitle"></h3>
+          </div>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Tutup"></button>
+        </div>
+        <div class="modal-body pt-2">
+          <p class="text-muted-theme mb-4" id="modalSummary"></p>
+
+          <div class="row g-3 mb-4">
+            <div class="col-md-6">
+              <div class="modal-detail-box h-100">
+                <h4 data-i18n="modal.challenge">Tantangan</h4>
+                <p id="modalChallenge" class="mb-0"></p>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="modal-detail-box h-100">
+                <h4 data-i18n="modal.solution">Solusi &amp; Fitur</h4>
+                <p id="modalSolution" class="mb-0"></p>
+              </div>
+            </div>
+          </div>
+
+          <div class="d-flex flex-wrap gap-2 mb-3" id="modalTech"></div>
+        </div>
+        <div class="modal-footer border-0 pt-0 justify-content-start gap-2">
+          <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-gradient" id="modalLiveLink" data-i18n="projects.liveDemo">Demo Langsung</a>
+          <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-glass" id="modalRepoLink" data-i18n="projects.sourceCode">Lihat GitHub</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast-custom" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <!-- Bootstrap 5.3.3 Bundle JS (Popper included) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
