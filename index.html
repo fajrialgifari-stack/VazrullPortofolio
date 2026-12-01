@@ -1,34 +1,34 @@
 <!DOCTYPE html>
 <html lang="id" data-theme="dark" data-vibe="aurora">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Portofolio Pribadi M. Fajri Algifari (Vazrull) — Mahasiswa Sistem Informasi UNPAM Serang, Web Developer yang mencintai alam, seni, sesama, dan kemajuan modern." />
-  <meta name="theme-color" content="#05100d" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portofolio Pribadi M. Fajri Algifari (Vazrull) — Mahasiswa Sistem Informasi UNPAM Serang, Web Developer yang mencintai alam, seni, sesama, dan kemajuan modern.">
+  <meta name="theme-color" content="#05100d">
   <title>M. Fajri Algifari (Vazrull) — Eco-Artistic Web Developer</title>
 
-  <!-- Google Fonts (Modern Tech + Editorial Art Serif) -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,600;1,700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <!-- Font kece dari Google Fonts (Modern Tech + Serif estetik) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,600;1,700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
 
-  <!-- Bootstrap 5.3.3 CSS & Bootstrap Icons (Framework) -->
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <!-- Bootstrap 5.3.3 & ikon-ikon kece biar gak ribet -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
 
-  <!-- Custom Immersive Eco-Artistic Styles -->
-  <link rel="stylesheet" href="styles.css" />
+  <!-- CSS custom biar vibes-nya makin hidup -->
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <!-- Scroll Progress Vine -->
+  <!-- Garis progress scroll di paling atas, biar ketauan udah scroll seberapa jauh -->
   <div class="scroll-progress" aria-hidden="true">
     <div class="scroll-progress-bar" id="scrollProgressBar"></div>
   </div>
 
-  <!-- Interactive Ambient Cursor Aura -->
+  <!-- Efek aura cahaya yang ngikutin kursor mouse, cakep bener -->
   <div class="cursor-aura" id="cursorAura" aria-hidden="true"></div>
 
-  <!-- Living Bioluminescent Ecosystem & Parallax Nature Layers -->
+  <!-- Latar belakang ekosistem alam + efek parallax biar gak polos-polos amat -->
   <div class="bg-canvas" aria-hidden="true">
     <div class="bg-orb bg-orb-1"></div>
     <div class="bg-orb bg-orb-2"></div>
@@ -36,32 +36,33 @@
     <div class="bg-noise"></div>
     <div class="bg-grid"></div>
 
-    <!-- Interactive Particle Canvas -->
+    <!-- Kanvas buat partikel kunang-kunang interaktif -->
     <canvas id="livingCanvas" class="living-canvas"></canvas>
 
-    <!-- Layered Forest Horizon, Mountains, Foliage & Wildlife Mural (with Parallax) -->
+    <!-- Pemandangan gunung, hutan, sama dedaunan pakai SVG + parallax -->
     <svg class="bg-nature-scene" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
       <g class="parallax-layer" data-depth="0.12">
-        <!-- Radiant Sun / Moon Halo -->
+        <!-- Matahari / bulan bercahaya -->
         <circle class="nature-sun" cx="1140" cy="210" r="145" />
         <circle class="nature-sun-ring" cx="1140" cy="210" r="195" fill="none" stroke-dasharray="6 8" />
       </g>
 
       <g class="parallax-layer" data-depth="0.22">
-        <!-- Distant Mountain Ridges -->
+        <!-- Barisan pegunungan jauh -->
         <path class="nature-ridge-far" d="M0 640 L180 515 L360 595 L590 465 L820 585 L1060 445 L1280 560 L1440 495 L1440 900 L0 900 Z" />
       </g>
 
       <g class="parallax-layer" data-depth="0.34">
+        <!-- Bukit lapisan tengah -->
         <path class="nature-ridge-mid" d="M0 715 C220 615, 420 735, 670 645 C920 555, 1180 680, 1440 605 L1440 900 L0 900 Z" />
       </g>
 
       <g class="parallax-layer" data-depth="0.45">
-        <!-- Foreground Rolling Forest Canopy -->
+        <!-- Kanopi hutan bagian depan -->
         <path class="nature-canopy" d="M0 805 Q90 735 190 795 T390 775 T610 805 T850 765 T1090 795 T1310 755 L1440 785 L1440 900 L0 900 Z" />
       </g>
 
-      <!-- Botanical Leaves Framing Top-Left & Bottom-Right -->
+      <!-- Dedaunan estetik di pojok kiri atas & kanan bawah -->
       <g class="nature-foliage parallax-layer" data-depth="0.18">
         <path d="M-20 40 C45 65, 110 120, 175 185" fill="none" stroke="currentColor" stroke-width="2.5" />
         <path d="M25 62 C70 20, 130 22, 142 66 C105 88, 55 86, 25 62 Z" />
@@ -77,7 +78,7 @@
         <path d="M98 765 C86 708, 126 672, 162 695 C158 738, 132 762, 98 765 Z" />
       </g>
 
-      <!-- Wildlife: Soaring Birds & Butterflies -->
+      <!-- Satwa liar: burung terbang & kupu-kupu biar makin berasa di alam -->
       <g class="nature-wildlife parallax-layer" data-depth="0.28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
         <path d="M275 185 Q292 168 308 185 Q324 168 340 185" />
         <path d="M342 152 Q355 139 368 152 Q381 139 394 152" />
@@ -85,14 +86,14 @@
       </g>
       <path class="nature-butterfly" d="M1230 345 C1214 322, 1188 330, 1202 352 C1188 366, 1208 380, 1228 362 C1248 380, 1268 366, 1254 352 C1268 330, 1242 322, 1230 345 Z" />
 
-      <!-- Flowing Organic Contour Lines -->
+      <!-- Garis kontur organik yang ngalir santai -->
       <g class="nature-contours" fill="none" stroke="currentColor" stroke-width="1">
         <path d="M-80 390 C 240 310, 480 460, 780 365 C 1060 280, 1280 410, 1520 330" />
         <path d="M-80 430 C 250 350, 490 500, 790 405 C 1070 320, 1290 450, 1520 370" />
       </g>
     </svg>
 
-    <!-- Drifting Golden Fireflies / Pollen Motes -->
+    <!-- Kunang-kunang emas melayang-layang -->
     <div class="firefly f1"></div>
     <div class="firefly f2"></div>
     <div class="firefly f3"></div>
@@ -100,10 +101,10 @@
     <div class="firefly f5"></div>
   </div>
 
-  <!-- Skip Link -->
+  <!-- Tombol skip buat aksesibilitas (langsung loncat ke konten utama) -->
   <a class="skip-link" href="#main-content" data-i18n="a11y.skip">Lompat ke konten utama</a>
 
-  <!-- Navbar (Bootstrap 5 Responsive Navbar + Atmosphere Vibe + Light/Dark Toggle) -->
+  <!-- ==================== NAVBAR ATAS (RESPONSIF + GANTI VIBE & TEMA) ==================== -->
   <header class="sticky-top glass-navbar">
     <nav class="navbar navbar-expand-lg py-2" aria-label="Navigasi Utama">
       <div class="container">
@@ -113,26 +114,25 @@
         </a>
 
         <div class="d-flex align-items-center gap-2 order-lg-3">
-          <!-- Refreshing Atmosphere / Vibe Switcher -->
+          <!-- Tombol ganti suasana warna (Vibe Switcher) -->
           <div class="vibe-switcher d-none d-sm-inline-flex" role="group" aria-label="Suasana warna">
             <button type="button" class="vibe-dot active" data-vibe="aurora" title="Aurora Canopy (Awal)" aria-label="Suasana Aurora Canopy" aria-pressed="true"></button>
             <button type="button" class="vibe-dot" data-vibe="breeze" title="Botanical Breeze (Segar)" aria-label="Suasana Botanical Breeze" aria-pressed="false"></button>
             <button type="button" class="vibe-dot" data-vibe="blossom" title="Twilight Blossom (Ekspresif)" aria-label="Suasana Twilight Blossom" aria-pressed="false"></button>
           </div>
 
-          <!-- Light / Dark Theme Toggle -->
+          <!-- Tombol ganti mode Terang / Gelap -->
           <button
             type="button"
             class="theme-toggle-btn"
             id="themeToggleBtn"
             aria-label="Ubah tema Terang atau Gelap"
             aria-pressed="false"
-            title="Mode Terang / Gelap"
-          >
+            title="Mode Terang / Gelap">
             <i class="bi bi-sun-fill" id="themeToggleIcon" aria-hidden="true"></i>
           </button>
 
-          <!-- Bilingual Switcher -->
+          <!-- Switcher bahasa ID / EN -->
           <div class="lang-toggle" role="group" aria-label="Language switcher">
             <button type="button" class="lang-btn active" data-lang="id" aria-pressed="true">ID</button>
             <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
@@ -143,14 +143,13 @@
           </a>
 
           <button
-            class="navbar-toggler glass-toggler"
             type="button"
+            class="navbar-toggler glass-toggler"
             data-bs-toggle="collapse"
             data-bs-target="#mainNavbar"
             aria-controls="mainNavbar"
             aria-expanded="false"
-            aria-label="Toggle navigation"
-          >
+            aria-label="Toggle navigation">
             <span class="navbar-toggler-icon"></span>
           </button>
         </div>
@@ -174,7 +173,7 @@
             </li>
           </ul>
 
-          <!-- Mobile Vibe Switcher -->
+          <!-- Ganti suasana warna versi HP -->
           <div class="d-flex d-sm-none align-items-center justify-content-between pt-2 pb-1 border-top border-subtle mt-2">
             <span class="small text-muted-theme" data-i18n="nav.vibeLabel">Suasana Visual</span>
             <div class="vibe-switcher" role="group" aria-label="Suasana warna mobile">
@@ -189,9 +188,7 @@
   </header>
 
   <main id="main-content">
-    <!-- ================================================================
-         1. HOME / BERANDA (IMMERSIVE & EXPRESSIVE HERO)
-         ================================================================ -->
+    <!-- ==================== 1. BERANDA / HERO (TAMPILAN PEMBUKA) ==================== -->
     <section class="section hero-section" id="home">
       <div class="container">
         <div class="row align-items-center g-4 g-lg-5">
@@ -222,14 +219,27 @@
               Mahasiswa Sistem Informasi di Universitas Pamulang Kampus Serang yang memadukan kecintaan pada alam, ketelitian seni, dan kepedulian terhadap sesama dengan kemajuan teknologi web modern.
             </p>
 
-            <!-- Value Pills Reflecting Personality -->
+            <!-- Badge nilai-nilai hidup yang ngewakilin kepribadian -->
             <div class="d-flex flex-wrap gap-2 mb-4">
-              <span class="value-badge"><i class="bi bi-tree-fill me-1"></i><span data-i18n="hero.valNature">Cinta Alam &amp; Makhluk Hidup</span></span>
-              <span class="value-badge"><i class="bi bi-palette-fill me-1"></i><span data-i18n="hero.valArt">Seni &amp; Presisi Detail</span></span>
-              <span class="value-badge"><i class="bi bi-heart-fill me-1"></i><span data-i18n="hero.valHuman">Peduli Sesama</span></span>
-              <span class="value-badge"><i class="bi bi-cpu-fill me-1"></i><span data-i18n="hero.valModern">Teknologi Modern</span></span>
+              <span class="value-badge">
+                <i class="bi bi-tree-fill me-1"></i>
+                <span data-i18n="hero.valNature">Cinta Alam &amp; Makhluk Hidup</span>
+              </span>
+              <span class="value-badge">
+                <i class="bi bi-palette-fill me-1"></i>
+                <span data-i18n="hero.valArt">Seni &amp; Presisi Detail</span>
+              </span>
+              <span class="value-badge">
+                <i class="bi bi-heart-fill me-1"></i>
+                <span data-i18n="hero.valHuman">Peduli Sesama</span>
+              </span>
+              <span class="value-badge">
+                <i class="bi bi-cpu-fill me-1"></i>
+                <span data-i18n="hero.valModern">Teknologi Modern</span>
+              </span>
             </div>
 
+            <!-- Tombol aksi utama -->
             <div class="d-flex flex-wrap gap-3 mb-4">
               <a href="#projects" class="btn btn-gradient btn-magnetic d-inline-flex align-items-center gap-2">
                 <span data-i18n="hero.ctaProjects">Lihat Proyek Saya</span>
@@ -240,7 +250,7 @@
               </a>
             </div>
 
-            <!-- Social Links -->
+            <!-- Link sosmed lengkap -->
             <div class="d-flex flex-wrap align-items-center gap-2">
               <a href="https://github.com/fajrialgifari-stack" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="GitHub" title="GitHub">
                 <i class="bi bi-github"></i>
@@ -260,7 +270,7 @@
             </div>
           </div>
 
-          <!-- Interactive 3D Tilt Profile Card -->
+          <!-- Kartu profil interaktif dengan efek 3D tilt -->
           <div class="col-lg-5 reveal" style="--delay: 120ms">
             <div class="glass-card glow-card profile-hero-card tilt-card p-4 text-center" data-tilt>
               <div class="profile-status-bar d-flex align-items-center justify-content-between mb-3">
@@ -283,8 +293,7 @@
                     alt="Foto Profil M. Fajri Algifari (Vazrull)"
                     class="profile-avatar-img"
                     width="220"
-                    height="220"
-                  />
+                    height="220">
                 </div>
               </div>
 
@@ -320,7 +329,7 @@
           </div>
         </div>
 
-        <!-- Gentle Scroll Cue -->
+        <!-- Ajakan halus buat scroll ke bawah -->
         <div class="hero-scroll-cue text-center mt-4 mt-lg-5 reveal" style="--delay: 220ms">
           <a href="#about" class="scroll-cue-link" aria-label="Gulir ke bagian Tentang Saya">
             <span class="scroll-cue-label" data-i18n="hero.scrollCue">Jelajahi Karya &amp; Cerita</span>
@@ -332,9 +341,7 @@
       </div>
     </section>
 
-    <!-- ================================================================
-         KINETIC MARQUEE RIBBON (EXPRESSIVE ETHOS & STACK)
-         ================================================================ -->
+    <!-- ==================== PITA MARQUEE BERJALAN (ETHOS & MOTTO) ==================== -->
     <div class="ethos-ribbon" aria-hidden="true">
       <div class="ethos-track" id="ethosTrack">
         <div class="ethos-group">
@@ -364,9 +371,7 @@
       </div>
     </div>
 
-    <!-- ================================================================
-         2. ABOUT ME / TENTANG SAYA (EXPRESSIVE BENTO & 4 PILLARS)
-         ================================================================ -->
+    <!-- ==================== 2. TENTANG SAYA (BENTO & 4 PILAR UTAMA) ==================== -->
     <section class="section" id="about">
       <div class="container">
         <div class="section-header reveal">
@@ -389,33 +394,41 @@
                 </p>
               </div>
 
-              <!-- Interactive 4 Pillars Explorer -->
+              <!-- Eksplorasi 4 pilar nilai hidup interaktif -->
               <div class="pillars-explorer mb-3">
                 <div class="d-flex flex-wrap gap-2 mb-3" role="tablist" aria-label="Pilar Nilai">
                   <button type="button" class="pillar-tab active" data-pillar="nature" role="tab" aria-selected="true">
-                    <i class="bi bi-tree-fill me-1"></i><span data-i18n="about.p1Label">Alam</span>
+                    <i class="bi bi-tree-fill me-1"></i>
+                    <span data-i18n="about.p1Label">Alam</span>
                   </button>
                   <button type="button" class="pillar-tab" data-pillar="art" role="tab" aria-selected="false">
-                    <i class="bi bi-palette-fill me-1"></i><span data-i18n="about.p2Label">Seni</span>
+                    <i class="bi bi-palette-fill me-1"></i>
+                    <span data-i18n="about.p2Label">Seni</span>
                   </button>
                   <button type="button" class="pillar-tab" data-pillar="human" role="tab" aria-selected="false">
-                    <i class="bi bi-heart-fill me-1"></i><span data-i18n="about.p3Label">Sesama</span>
+                    <i class="bi bi-heart-fill me-1"></i>
+                    <span data-i18n="about.p3Label">Sesama</span>
                   </button>
                   <button type="button" class="pillar-tab" data-pillar="tech" role="tab" aria-selected="false">
-                    <i class="bi bi-cpu-fill me-1"></i><span data-i18n="about.p4Label">Teknologi</span>
+                    <i class="bi bi-cpu-fill me-1"></i>
+                    <span data-i18n="about.p4Label">Teknologi</span>
                   </button>
                 </div>
+
                 <div class="pillar-panel" id="pillarPanel" role="tabpanel">
                   <div class="d-flex align-items-start gap-3">
                     <span class="pillar-panel-icon" id="pillarIcon"><i class="bi bi-tree-fill"></i></span>
                     <div>
                       <h3 class="h6 fw-bold mb-1" id="pillarTitle">Selaras dengan Alam &amp; Makhluk Hidup</h3>
-                      <p class="small text-muted-theme mb-0" id="pillarDesc">Terinspirasi dari ketenangan hutan, tumbuhan, dan satwa—menghadirkan desain digital yang terasa organik, segar, dan tidak melelahkan mata.</p>
+                      <p class="small text-muted-theme mb-0" id="pillarDesc">
+                        Terinspirasi dari ketenangan hutan, tumbuhan, dan satwa—menghadirkan desain digital yang terasa organik, segar, dan tidak melelahkan mata.
+                      </p>
                     </div>
                   </div>
                 </div>
               </div>
 
+              <!-- Sorotan keunggulan -->
               <div class="row g-3">
                 <div class="col-sm-6">
                   <div class="highlight-item h-100">
@@ -439,7 +452,7 @@
             </div>
           </div>
 
-          <!-- Personal Data Card -->
+          <!-- Kartu biodata & info kampus -->
           <div class="col-lg-5 reveal" style="--delay: 100ms">
             <div class="glass-card glow-card p-4 p-md-5 h-100 d-flex flex-column justify-content-between">
               <div>
@@ -494,9 +507,7 @@
       </div>
     </section>
 
-    <!-- ================================================================
-         3. SKILLS / KEMAMPUAN
-         ================================================================ -->
+    <!-- ==================== 3. KEMAMPUAN / SKILLS ==================== -->
     <section class="section" id="skills">
       <div class="container">
         <div class="section-header reveal">
@@ -508,6 +519,7 @@
         </div>
 
         <div class="row g-4">
+          <!-- Skill Frontend -->
           <div class="col-md-6 col-lg-4 reveal">
             <article class="glass-card glow-card skill-card h-100">
               <div class="skill-icon-box">
@@ -519,7 +531,8 @@
               <div class="skill-bars mb-3">
                 <div class="skill-bar-item">
                   <div class="d-flex justify-content-between small mb-1">
-                    <span>HTML5 &amp; CSS3</span><span class="text-accent font-mono">90%</span>
+                    <span>HTML5 &amp; CSS3</span>
+                    <span class="text-accent font-mono">90%</span>
                   </div>
                   <div class="progress glass-progress" role="progressbar" aria-label="HTML5 and CSS3" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100">
                     <div class="progress-bar" data-width="90%" style="width: 0%"></div>
@@ -527,7 +540,8 @@
                 </div>
                 <div class="skill-bar-item">
                   <div class="d-flex justify-content-between small mb-1">
-                    <span>Bootstrap 5</span><span class="text-accent font-mono">85%</span>
+                    <span>Bootstrap 5</span>
+                    <span class="text-accent font-mono">85%</span>
                   </div>
                   <div class="progress glass-progress" role="progressbar" aria-label="Bootstrap 5" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100">
                     <div class="progress-bar" data-width="85%" style="width: 0%"></div>
@@ -535,7 +549,8 @@
                 </div>
                 <div class="skill-bar-item">
                   <div class="d-flex justify-content-between small mb-1">
-                    <span>JavaScript (ES6+)</span><span class="text-accent font-mono">80%</span>
+                    <span>JavaScript (ES6+)</span>
+                    <span class="text-accent font-mono">80%</span>
                   </div>
                   <div class="progress glass-progress" role="progressbar" aria-label="JavaScript" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100">
                     <div class="progress-bar" data-width="80%" style="width: 0%"></div>
@@ -552,6 +567,7 @@
             </article>
           </div>
 
+          <!-- Skill Backend -->
           <div class="col-md-6 col-lg-4 reveal" style="--delay: 80ms">
             <article class="glass-card glow-card skill-card h-100">
               <div class="skill-icon-box">
@@ -563,7 +579,8 @@
               <div class="skill-bars mb-3">
                 <div class="skill-bar-item">
                   <div class="d-flex justify-content-between small mb-1">
-                    <span>MySQL / SQL</span><span class="text-accent font-mono">82%</span>
+                    <span>MySQL / SQL</span>
+                    <span class="text-accent font-mono">82%</span>
                   </div>
                   <div class="progress glass-progress" role="progressbar" aria-label="MySQL" aria-valuenow="82" aria-valuemin="0" aria-valuemax="100">
                     <div class="progress-bar" data-width="82%" style="width: 0%"></div>
@@ -571,7 +588,8 @@
                 </div>
                 <div class="skill-bar-item">
                   <div class="d-flex justify-content-between small mb-1">
-                    <span>PHP / Node.js</span><span class="text-accent font-mono">75%</span>
+                    <span>PHP / Node.js</span>
+                    <span class="text-accent font-mono">75%</span>
                   </div>
                   <div class="progress glass-progress" role="progressbar" aria-label="PHP and Node.js" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100">
                     <div class="progress-bar" data-width="75%" style="width: 0%"></div>
@@ -579,7 +597,8 @@
                 </div>
                 <div class="skill-bar-item">
                   <div class="d-flex justify-content-between small mb-1">
-                    <span>REST API &amp; JSON</span><span class="text-accent font-mono">78%</span>
+                    <span>REST API &amp; JSON</span>
+                    <span class="text-accent font-mono">78%</span>
                   </div>
                   <div class="progress glass-progress" role="progressbar" aria-label="REST API" aria-valuenow="78" aria-valuemin="0" aria-valuemax="100">
                     <div class="progress-bar" data-width="78%" style="width: 0%"></div>
@@ -596,6 +615,7 @@
             </article>
           </div>
 
+          <!-- Skill Sistem Informasi & Seni UI -->
           <div class="col-md-12 col-lg-4 reveal" style="--delay: 160ms">
             <article class="glass-card glow-card skill-card h-100">
               <div class="skill-icon-box">
@@ -607,7 +627,8 @@
               <div class="skill-bars mb-3">
                 <div class="skill-bar-item">
                   <div class="d-flex justify-content-between small mb-1">
-                    <span>Git &amp; GitHub</span><span class="text-accent font-mono">84%</span>
+                    <span>Git &amp; GitHub</span>
+                    <span class="text-accent font-mono">84%</span>
                   </div>
                   <div class="progress glass-progress" role="progressbar" aria-label="Git and GitHub" aria-valuenow="84" aria-valuemin="0" aria-valuemax="100">
                     <div class="progress-bar" data-width="84%" style="width: 0%"></div>
@@ -615,7 +636,8 @@
                 </div>
                 <div class="skill-bar-item">
                   <div class="d-flex justify-content-between small mb-1">
-                    <span>UML &amp; ERD Design</span><span class="text-accent font-mono">85%</span>
+                    <span>UML &amp; ERD Design</span>
+                    <span class="text-accent font-mono">85%</span>
                   </div>
                   <div class="progress glass-progress" role="progressbar" aria-label="UML and ERD" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100">
                     <div class="progress-bar" data-width="85%" style="width: 0%"></div>
@@ -623,7 +645,8 @@
                 </div>
                 <div class="skill-bar-item">
                   <div class="d-flex justify-content-between small mb-1">
-                    <span>Figma &amp; Visual Design</span><span class="text-accent font-mono">82%</span>
+                    <span>Figma &amp; Visual Design</span>
+                    <span class="text-accent font-mono">82%</span>
                   </div>
                   <div class="progress glass-progress" role="progressbar" aria-label="Figma" aria-valuenow="82" aria-valuemin="0" aria-valuemax="100">
                     <div class="progress-bar" data-width="82%" style="width: 0%"></div>
@@ -643,9 +666,7 @@
       </div>
     </section>
 
-    <!-- ================================================================
-         4. PORTFOLIO / PROJECTS (6 PROYEK DENGAN BESPOKE MINI PREVIEW)
-         ================================================================ -->
+    <!-- ==================== 4. PORTOFOLIO PROYEK (6 KARYA + MINI PREVIEW) ==================== -->
     <section class="section" id="projects">
       <div class="container">
         <div class="section-header d-flex flex-wrap align-items-end justify-content-between gap-3 reveal">
@@ -662,14 +683,12 @@
         </div>
 
         <div class="row g-4" id="projectsGrid">
-          <!-- Rendered dynamically via script.js -->
+          <!-- Di-render otomatis lewat script.js biar rapi -->
         </div>
       </div>
     </section>
 
-    <!-- ================================================================
-         5. CONTACT / KONTAK
-         ================================================================ -->
+    <!-- ==================== 5. KONTAK & KOLABORASI ==================== -->
     <section class="section" id="contact">
       <div class="container">
         <div class="section-header reveal">
@@ -728,19 +747,49 @@
               <div class="row g-3">
                 <div class="col-md-6">
                   <label for="nameInput" class="form-label small fw-semibold" data-i18n="contact.formName">Nama Lengkap</label>
-                  <input type="text" class="form-control glass-input" id="nameInput" name="name" required autocomplete="name" placeholder="Nama Anda" data-i18n-placeholder="contact.formNamePh" />
+                  <input
+                    type="text"
+                    class="form-control glass-input"
+                    id="nameInput"
+                    name="name"
+                    required
+                    autocomplete="name"
+                    placeholder="Nama Anda"
+                    data-i18n-placeholder="contact.formNamePh">
                 </div>
                 <div class="col-md-6">
                   <label for="emailInput" class="form-label small fw-semibold" data-i18n="contact.formEmail">Alamat Email</label>
-                  <input type="email" class="form-control glass-input" id="emailInput" name="email" required autocomplete="email" placeholder="nama@email.com" data-i18n-placeholder="contact.formEmailPh" />
+                  <input
+                    type="email"
+                    class="form-control glass-input"
+                    id="emailInput"
+                    name="email"
+                    required
+                    autocomplete="email"
+                    placeholder="nama@email.com"
+                    data-i18n-placeholder="contact.formEmailPh">
                 </div>
                 <div class="col-12">
                   <label for="subjectInput" class="form-label small fw-semibold" data-i18n="contact.formSubject">Subjek</label>
-                  <input type="text" class="form-control glass-input" id="subjectInput" name="subject" required placeholder="Diskusi proyek atau kolaborasi" data-i18n-placeholder="contact.formSubjectPh" />
+                  <input
+                    type="text"
+                    class="form-control glass-input"
+                    id="subjectInput"
+                    name="subject"
+                    required
+                    placeholder="Diskusi proyek atau kolaborasi"
+                    data-i18n-placeholder="contact.formSubjectPh">
                 </div>
                 <div class="col-12">
                   <label for="messageInput" class="form-label small fw-semibold" data-i18n="contact.formMessage">Pesan</label>
-                  <textarea class="form-control glass-input" id="messageInput" name="message" rows="4" required placeholder="Tulis pesan Anda di sini..." data-i18n-placeholder="contact.formMessagePh"></textarea>
+                  <textarea
+                    class="form-control glass-input"
+                    id="messageInput"
+                    name="message"
+                    rows="4"
+                    required
+                    placeholder="Tulis pesan Anda di sini..."
+                    data-i18n-placeholder="contact.formMessagePh"></textarea>
                 </div>
                 <div class="col-12 mt-3">
                   <button type="submit" class="btn btn-gradient btn-magnetic w-100 py-2 d-inline-flex align-items-center justify-content-center gap-2" id="submitContactBtn">
@@ -756,9 +805,7 @@
     </section>
   </main>
 
-  <!-- ================================================================
-       6. FOOTER
-       ================================================================ -->
+  <!-- ==================== 6. FOOTER BAWAH ==================== -->
   <footer class="footer py-4">
     <div class="container">
       <div class="row align-items-center gy-3">
@@ -782,7 +829,7 @@
     </div>
   </footer>
 
-  <!-- Bootstrap 5 Modal for Project Details -->
+  <!-- Modal Bootstrap 5 buat intip detail studi kasus proyek -->
   <div class="modal fade" id="projectModal" tabindex="-1" aria-labelledby="modalTitle" aria-hidden="true">
     <div class="modal-dialog modal-dialog-centered modal-lg">
       <div class="modal-content glass-modal">
@@ -821,10 +868,10 @@
     </div>
   </div>
 
-  <!-- Toast Notification -->
+  <!-- Notifikasi toast melayang -->
   <div class="toast-custom" id="toast" role="status" aria-live="polite" hidden></div>
 
-  <!-- Bootstrap 5.3.3 Bundle JS (Popper included) -->
+  <!-- Bundle JS Bootstrap 5.3.3 & script utama kita -->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
   <script src="script.js"></script>
 </body>
